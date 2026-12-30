@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Arisan RT 05", "amount": 100000, "period": "monthly", "totalSlot": 5, "inviteCode": "RTLMAJYA", "status": "running", "startDate": "2026-11-10", "adminId": 1 },
+  { "id": 2, "name": "Arisan Kantor Lantai 3", "amount": 50000, "period": "weekly", "totalSlot": 4, "inviteCode": "KANTRLT3", "status": "running", "startDate": "2027-01-04", "adminId": 2 },
+  { "id": 3, "name": "Arisan Keluarga Besar", "amount": 250000, "period": "monthly", "totalSlot": 6, "inviteCode": "KELUARGA", "status": "open", "startDate": "2027-06-01", "adminId": 1 }
+]

@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "Rina Marlina", "email": "admin@demo.com", "password": "admin12345", "phoneNumber": "081200000001" },
+  { "id": 2, "name": "Budi Santoso", "email": "anggota@demo.com", "password": "anggota12345", "phoneNumber": "081200000002" },
+  { "id": 3, "name": "Siti Rahmawati", "email": "siti@demo.com", "password": "anggota12345", "phoneNumber": "081200000003" },
+  { "id": 4, "name": "Agus Wijaya", "email": "agus@demo.com", "password": "anggota12345", "phoneNumber": "081200000004" },
+  { "id": 5, "name": "Dewi Anggraini", "email": "dewi@demo.com", "password": "anggota12345", "phoneNumber": "081200000005" },
+  { "id": 6, "name": "Hendra Saputra", "email": "hendra@demo.com", "password": "anggota12345", "phoneNumber": "081200000006" },
+  { "id": 7, "name": "Maya Kusuma", "email": "maya@demo.com", "password": "anggota12345", "phoneNumber": "081200000007" },
+  { "id": 8, "name": "Joko Prasetyo", "email": "joko@demo.com", "password": "anggota12345", "phoneNumber": "081200000008" }
+]

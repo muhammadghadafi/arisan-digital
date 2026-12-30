@@ -1,0 +1,19 @@
+[
+  { "id": 1, "roundId": 1, "userId": 1, "amount": 100000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "verified", "aiNote": "Bukti transfer terbaca, nominal Rp100.000 sesuai." },
+  { "id": 2, "roundId": 1, "userId": 2, "amount": 100000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "verified", "aiNote": "Bukti transfer terbaca, nominal Rp100.000 sesuai." },
+  { "id": 3, "roundId": 1, "userId": 3, "amount": 100000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "verified", "aiNote": "Bukti transfer terbaca, nominal Rp100.000 sesuai." },
+  { "id": 4, "roundId": 1, "userId": 4, "amount": 100000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "verified", "aiNote": null },
+  { "id": 5, "roundId": 1, "userId": 5, "amount": 100000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "verified", "aiNote": "Bukti transfer terbaca, nominal Rp100.000 sesuai." },
+  { "id": 6, "roundId": 2, "userId": 1, "amount": 100000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "verified", "aiNote": "Bukti transfer terbaca, nominal Rp100.000 sesuai." },
+  { "id": 7, "roundId": 2, "userId": 2, "amount": 100000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "verified", "aiNote": "Bukti transfer terbaca, nominal Rp100.000 sesuai." },
+  { "id": 8, "roundId": 2, "userId": 3, "amount": 100000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "verified", "aiNote": "Bukti transfer terbaca, nominal Rp100.000 sesuai." },
+  { "id": 9, "roundId": 2, "userId": 4, "amount": 100000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "verified", "aiNote": "Bukti transfer terbaca, nominal Rp100.000 sesuai." },
+  { "id": 10, "roundId": 2, "userId": 5, "amount": 100000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "verified", "aiNote": null },
+  { "id": 11, "roundId": 3, "userId": 1, "amount": 100000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "verified", "aiNote": "Bukti transfer terbaca, nominal Rp100.000 sesuai." },
+  { "id": 12, "roundId": 3, "userId": 2, "amount": 100000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "verified", "aiNote": "Bukti transfer terbaca, nominal Rp100.000 sesuai." },
+  { "id": 13, "roundId": 3, "userId": 4, "amount": 100000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "verified", "aiNote": "Bukti transfer terbaca, nominal Rp100.000 sesuai." },
+  { "id": 14, "roundId": 3, "userId": 5, "amount": 100000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "verified", "aiNote": "Bukti transfer terbaca, nominal Rp100.000 sesuai." },
+  { "id": 15, "roundId": 3, "userId": 3, "amount": 100000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "pending", "aiNote": "Bukti transfer terbaca, nominal Rp100.000 sesuai." },
+  { "id": 16, "roundId": 6, "userId": 2, "amount": 50000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "verified", "aiNote": "Bukti transfer terbaca, nominal Rp50.000 sesuai." },
+  { "id": 17, "roundId": 6, "userId": 3, "amount": 50000, "proofUrl": "https://res.cloudinary.com/demo/image/upload/sample.jpg", "status": "rejected", "aiNote": "Nominal di gambar Rp5.000, seharusnya Rp50.000." }
+]
